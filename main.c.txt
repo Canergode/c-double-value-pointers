@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+void doubleValue(int *num)
+{
+    *num *= 2;
+}
+
+int main()
+{
+    int number = 12;
+    int *num = &number;
+
+    doubleValue(num);
+
+    printf("%d\n",*num);
+
+    return 0;
+}
